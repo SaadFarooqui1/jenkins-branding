@@ -1,0 +1,57 @@
+/* ===== TeamX Pakistan Jenkins Branding ===== */
+
+/* Replace Jenkins logo on login screen */
+.login .logo, 
+#jenkins-head-icon {
+    background-image: url("https://teamx.pk/assets/logo.png") !important;
+    background-size: contain !important;
+    background-repeat: no-repeat !important;
+    background-position: center !important;
+    width: 220px !important;   /* adjust width for your logo */
+    height: 100px !important;  /* adjust height for your logo */
+    margin: 0 auto !important;
+}
+
+/* Hide default Jenkins SVG logo */
+#jenkins-head-icon svg {
+    display: none !important;
+}
+
+/* Change background color of header bar */
+#jenkins-head {
+    background-color: #0d1b2a !important; /* dark blue/black tone */
+    border-bottom: 2px solid #ff7f00 !important; /* orange accent */
+}
+
+/* Change login screen background */
+.login-page {
+    background: linear-gradient(135deg, #0d1b2a, #1b263b) !important;
+}
+
+/* Style login form */
+.login {
+    background: #ffffff !important;
+    border-radius: 10px !important;
+    padding: 25px !important;
+    box-shadow: 0px 8px 25px rgba(0, 0, 0, 0.2) !important;
+}
+
+/* Customize login button */
+button[type="submit"] {
+    background-color: #ff7f00 !important; /* TeamX orange */
+    border: none !important;
+    color: white !important;
+    font-weight: bold !important;
+    border-radius: 6px !important;
+    padding: 10px 20px !important;
+}
+
+button[type="submit"]:hover {
+    background-color: #e66d00 !important;
+}
+
+/* Footer / Version text */
+#footer {
+    color: #ff7f00 !important;
+    font-weight: bold !important;
+}
